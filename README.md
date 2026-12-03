@@ -37,8 +37,7 @@ and training with data augmentation.
 The project uses the Massachusetts Buildings Dataset.
 
 Dataset source:
-https://www.cs.toronto.edu/~vmnih/data/mass_buildings/
-
+https:https://www.cs.toronto.edu/~vmnih/data/
 | Dataset Split | Images |
 |---|---:|
 | Training | 137 |
