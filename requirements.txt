@@ -1,0 +1,10 @@
+tensorflow==2.16.1
+keras==3.12.4
+numpy==1.26.4
+opencv-python==4.10.0.84
+matplotlib==3.10.9
+pandas==2.3.3
+Pillow==12.3.0
+requests==2.34.2
+tqdm==4.70.1
+scikit-learn==1.7.2

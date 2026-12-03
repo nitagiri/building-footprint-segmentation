@@ -1,0 +1,2 @@
+model,parameters,epochs_completed,best_epoch,training_minutes,best_val_iou,val_accuracy,val_precision,val_recall,val_soft_dice
+unet_augmented,484849,10,10,80.41984736166667,0.565851092338562,0.9404885172843933,0.7262246012687683,0.7192875146865845,0.6615200638771057

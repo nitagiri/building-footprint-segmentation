@@ -1,0 +1,45 @@
+# Datasets
+dataset/
+processed_data/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Trained models
+models/
+*.keras
+*.h5
+
+# Training logs
+logs/
+
+# Academic submission
+Final_Submission/
+report/
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.zip
+
+# Generated prediction files
+results/test_predictions/
+figures/prediction_visualizations/
