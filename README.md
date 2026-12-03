@@ -1,8 +1,19 @@
 # Building Footprint Segmentation Using U-Net
 
-A deep learning project that automatically segments building
-footprints from aerial imagery using a U-Net convolutional
-neural network.
+Developed a U-Net deep learning model for automated building
+footprint extraction from aerial imagery.
+
+- Trained and evaluated a CNN with 484,849 parameters.
+- Achieved 91.7% accuracy on unseen test data.
+- Achieved 0.634 IoU and 0.776 Dice score.
+- Compared baseline and augmented training approaches.
+- Implemented an end-to-end data preprocessing, training,
+  evaluation, and visualization pipeline.
+
+**Technologies:** Python, TensorFlow, Keras, OpenCV, NumPy
+
+[View Repository](https://github.com/nitagiri/building-footprint-segmentation)
+
 
 ## Project Overview
 
